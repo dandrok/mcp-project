@@ -14,3 +14,5 @@ const server = new McpServer({
     tools: {},
   },
 });
+
+// echo '{"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {"name": "add", "arguments": {}}}' | npm run mcp | jq
